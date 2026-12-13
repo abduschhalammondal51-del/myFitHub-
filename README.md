@@ -41,4 +41,4 @@ Long study sessions, sitting, and screen time often make physical activity irreg
 
 ## Disclaimer
 This project is a student demo application built for educational purposes using sample or user-entered data. It does not provide medical, health, or fitness advice, and no personal data is transmitted to external servers.
-> **Note:** `myFitHub` is an independent student hackathon project and is not affiliated with, endorsed by, or connected to any existing commercial fitness platforms or services bearing a similar name.
+> **Note:** `myFitHub` is an independent student hackathon project and is not affiliated with, endorsed by,  or  connected to  any existing commercial fitness platforms or services bearing a similar name.
